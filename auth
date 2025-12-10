@@ -1,0 +1,2 @@
+#!/bin/bash
+cd /home/base58/bin/.scripts/getauthbearer && npm start --silent -- "$@"

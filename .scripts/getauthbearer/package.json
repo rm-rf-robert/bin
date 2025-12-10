@@ -1,0 +1,26 @@
+{
+  "name": "getbearer",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "tsx src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@aws-sdk/client-secrets-manager": "^3.947.0",
+    "@aws-sdk/credential-provider-sso": "^3.947.0",
+    "axios": "^1.13.2",
+    "clipboardy": "^5.0.1",
+    "commander": "^14.0.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2"
+  }
+}
